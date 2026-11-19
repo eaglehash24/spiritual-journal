@@ -446,6 +446,7 @@ const observationStatus = document.querySelector('#observation-status');
 const observationList = document.querySelector('#observation-list');
 const blocksKicker = document.querySelector('#blocks-kicker');
 const blocksProgressHeading = document.querySelector('#blocks-progress-heading');
+const blocksDate = document.querySelector('#blocks-date');
 const journalBlockButtons = document.querySelectorAll('[data-journal-block]');
 const blockSelection = document.querySelector('#block-selection');
 const nonviolenceKicker = document.querySelector('#nonviolence-kicker');
@@ -1791,6 +1792,7 @@ function updateSaveStatus() {
 
 function updateBlockSelection() {
   updateBlockCompletion();
+  blocksDate.textContent = formatDate(getTodayKey());
   if (!selectedBlock) {
     blockSelection.hidden = true;
     return;

@@ -341,7 +341,7 @@ h1 {
 .blocks-panel .journal-kicker { margin-bottom: 4px; text-align: center; }
 
 .blocks-progress-heading {
-  margin: 0 0 12px;
+  margin: 0;
   color: var(--olive);
   font-size: 11px;
   font-weight: 700;
@@ -349,6 +349,8 @@ h1 {
   line-height: 1.2;
   text-align: center;
 }
+
+.blocks-date { margin: 8px 0 12px; text-align: center; }
 
 .journal-block-list {
   display: grid;
