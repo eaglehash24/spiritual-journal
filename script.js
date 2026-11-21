@@ -6,7 +6,7 @@ const uiCopy = Object.freeze({
   ru: {
     htmlLang: 'ru', dateLocale: 'ru-RU', title: 'Духовный дневник', subtitle: 'Самоисследование', begin: 'Начать',
     firstStep: 'Первый шаг начинается с тихого вдоха.', menuBack: 'На главный экран', backToMenu: 'К меню', menuTitle: 'Дневник',
-    continueEntries: 'Продолжить запись', editPrevious: 'Просмотр дневника', selectDate: 'Выберите дату',
+    continueEntries: 'Заполнить сегодня', editPrevious: 'Просмотр дневника', selectDate: 'Выберите дату',
     instructionButton: 'Инструкция', instructionTitle: 'Инструкция по ведению духовного дневника', instructionBack: 'К меню', instructionMenuButton: 'Назад в главное меню',
     observationsButton: 'Мои наблюдения', observationsTitle: 'Мои наблюдения', observationsBack: 'К меню',
     observationsIntro: 'Свободные заметки о переживаниях, ситуациях, осознаниях и направлениях внутренней работы.',
@@ -37,14 +37,14 @@ const uiCopy = Object.freeze({
     vegetarianFoodTitle: 'Вегетарианское питание',
     selflessServiceTitle: 'Бескорыстное служение', dailyChoicesReadOnly: 'Просмотр сохранённой записи.',
     dailyChoicesYes: 'Да', dailyChoicesNo: 'Нет',
-    meditationTitle: 'Время медитации', meditationReadOnly: 'Просмотр сохранённой записи.', meditationHours: 'ч.',
+    meditationTitle: 'Время медитации', meditationReadOnly: 'Просмотр сохранённой записи.', meditationHours: 'ч.', meditationMinutes: 'мин.', meditationHoursLabel: 'Часы', meditationMinutesLabel: 'Минуты',
     meditationCounters: { meditationInnerLight: 'На внутренний свет', meditationInnerSound: 'На внутренний звук' },
     nonviolenceReadOnly: 'Просмотр сохранённой записи.',
     nonviolenceProgress: 'Заполнено {filled} из 3 граф', nonviolenceStartReminder: 'Начните с любой графы.',
     nonviolenceRemaining: 'Осталось заполнить: {fields}', nonviolenceComplete: 'Все графы заполнены.',
     nonviolenceSaving: 'Сохраняем…', nonviolenceAutoSaved: 'Сохранено автоматически', nonviolenceSaved: 'Сохранено',
     nonviolenceStorageError: 'Не удалось сохранить. Повторите попытку.', retry: 'Повторить',
-    allBlocks: 'Все блоки', nextBlock: 'Следующий блок', nextBlockMessage: 'Этот раздел пока в разработке.',
+    allBlocks: 'Все блоки', finish: 'Завершить', nextBlock: 'Следующий блок', nextBlockMessage: 'Этот раздел пока в разработке.',
     nonviolenceCounters: { thoughts: 'В мыслях', words: 'В словах', actions: 'В поступках' },
     truthfulnessCounters: {
       untruth: 'Ложь', deception: 'Обман', hypocrisy: 'Лицемерие', fraud: 'Мошенничество',
@@ -55,8 +55,9 @@ const uiCopy = Object.freeze({
       knowledgePride: 'Гордость знаниями', wealthPride: 'Гордость богатством', statusPride: 'Гордость статусом',
     },
     decreaseCounter: 'Уменьшить количество нарушений: {label}', increaseCounter: 'Увеличить количество нарушений: {label}',
-    decreaseMeditation: 'Уменьшить время медитации: {label}', increaseMeditation: 'Увеличить время медитации: {label}',
-    blocksProgressHeading: 'РАЗДЕЛЫ / ЗАПОЛНЕНО',
+    decreaseMeditationHours: 'Уменьшить часы медитации: {label}', increaseMeditationHours: 'Увеличить часы медитации: {label}',
+    decreaseMeditationMinutes: 'Уменьшить минуты медитации: {label}', increaseMeditationMinutes: 'Увеличить минуты медитации: {label}',
+    blocksProgressHeading: 'РАЗДЕЛЫ / ПРОГРЕСС',
     blocks: {
       nonviolence: 'Ненасилие', truthfulness: 'Правдивость', chastity: 'Целомудрие',
       loveHumility: 'Любовь ко всем существам', vegetarianDiet: 'Вегетарианское питание',
@@ -66,7 +67,7 @@ const uiCopy = Object.freeze({
   uk: {
     htmlLang: 'uk', dateLocale: 'uk-UA', title: 'Духовний щоденник', subtitle: 'Самодослідження', begin: 'Почати',
     firstStep: 'Перший крок починається з тихого вдиху.', menuBack: 'На головний екран', backToMenu: 'До меню', menuTitle: 'Щоденник',
-    continueEntries: 'Продовжити запис', editPrevious: 'Перегляд щоденника', selectDate: 'Оберіть дату',
+    continueEntries: 'Заповнити сьогодні', editPrevious: 'Перегляд щоденника', selectDate: 'Оберіть дату',
     instructionButton: 'Інструкція', instructionTitle: 'Інструкція з ведення духовного щоденника', instructionBack: 'До меню', instructionMenuButton: 'До головного меню',
     observationsButton: 'Мої спостереження', observationsTitle: 'Мої спостереження', observationsBack: 'До меню',
     observationsIntro: 'Вільні нотатки про переживання, ситуації, усвідомлення та напрями внутрішньої роботи.',
@@ -97,14 +98,14 @@ const uiCopy = Object.freeze({
     vegetarianFoodTitle: 'Вегетарианське харчування',
     selflessServiceTitle: 'Безкорисливе служіння', dailyChoicesReadOnly: 'Перегляд збереженого запису.',
     dailyChoicesYes: 'Так', dailyChoicesNo: 'Ні',
-    meditationTitle: 'Час медитації', meditationReadOnly: 'Перегляд збереженого запису.', meditationHours: 'год.',
+    meditationTitle: 'Час медитації', meditationReadOnly: 'Перегляд збереженого запису.', meditationHours: 'год.', meditationMinutes: 'хв.', meditationHoursLabel: 'Години', meditationMinutesLabel: 'Хвилини',
     meditationCounters: { meditationInnerLight: 'На внутрішнє світло', meditationInnerSound: 'На внутрішній звук' },
     nonviolenceReadOnly: 'Перегляд збереженого запису.',
     nonviolenceProgress: 'Заповнено {filled} з 3 граф', nonviolenceStartReminder: 'Почніть із будь-якої графи.',
     nonviolenceRemaining: 'Залишилося заповнити: {fields}', nonviolenceComplete: 'Усі графи заповнено.',
     nonviolenceSaving: 'Зберігаємо…', nonviolenceAutoSaved: 'Збережено автоматично', nonviolenceSaved: 'Збережено',
     nonviolenceStorageError: 'Не вдалося зберегти. Повторіть спробу.', retry: 'Повторити',
-    allBlocks: 'Усі блоки', nextBlock: 'Наступний блок', nextBlockMessage: 'Цей розділ ще в розробці.',
+    allBlocks: 'Усі блоки', finish: 'Завершити', nextBlock: 'Наступний блок', nextBlockMessage: 'Цей розділ ще в розробці.',
     nonviolenceCounters: { thoughts: 'У думках', words: 'У словах', actions: 'У вчинках' },
     truthfulnessCounters: {
       untruth: 'Неправда', deception: 'Обман', hypocrisy: 'Лицемірство', fraud: 'Шахрайство',
@@ -115,8 +116,9 @@ const uiCopy = Object.freeze({
       knowledgePride: 'Гордість знаннями', wealthPride: 'Гордість багатством', statusPride: 'Гордість статусом',
     },
     decreaseCounter: 'Зменшити кількість порушень: {label}', increaseCounter: 'Збільшити кількість порушень: {label}',
-    decreaseMeditation: 'Зменшити час медитації: {label}', increaseMeditation: 'Збільшити час медитації: {label}',
-    blocksProgressHeading: 'РОЗДІЛИ / ЗАПОВНЕНО',
+    decreaseMeditationHours: 'Зменшити години медитації: {label}', increaseMeditationHours: 'Збільшити години медитації: {label}',
+    decreaseMeditationMinutes: 'Зменшити хвилини медитації: {label}', increaseMeditationMinutes: 'Збільшити хвилини медитації: {label}',
+    blocksProgressHeading: 'РОЗДІЛИ / ПРОГРЕС',
     blocks: {
       nonviolence: 'Ненасильство', truthfulness: 'Правдивість', chastity: 'Цнотливість',
       loveHumility: 'Любов до всіх істот', vegetarianDiet: 'Вегетарианське харчування',
@@ -126,7 +128,7 @@ const uiCopy = Object.freeze({
   en: {
     htmlLang: 'en', dateLocale: 'en-US', title: 'Spiritual Journal', subtitle: 'Self-Inquiry', begin: 'Begin',
     firstStep: 'The first step begins with one quiet breath.', menuBack: 'Back to home screen', backToMenu: 'Back to menu', menuTitle: 'Journal',
-    continueEntries: 'Continue entry', editPrevious: 'View journal', selectDate: 'Choose a date',
+    continueEntries: 'Fill in today', editPrevious: 'View journal', selectDate: 'Choose a date',
     instructionButton: 'Guide', instructionTitle: 'Guide to Keeping a Spiritual Journal', instructionBack: 'Back to Menu', instructionMenuButton: 'Back to main menu',
     observationsButton: 'My observations', observationsTitle: 'My observations', observationsBack: 'Back to Menu',
     observationsIntro: 'Free notes about experiences, situations, insights, and directions for inner work.',
@@ -157,14 +159,14 @@ const uiCopy = Object.freeze({
     vegetarianFoodTitle: 'Vegetarian diet',
     selflessServiceTitle: 'Selfless service', dailyChoicesReadOnly: 'Viewing a saved entry.',
     dailyChoicesYes: 'Yes', dailyChoicesNo: 'No',
-    meditationTitle: 'Meditation time', meditationReadOnly: 'Viewing a saved entry.', meditationHours: 'hours',
+    meditationTitle: 'Meditation time', meditationReadOnly: 'Viewing a saved entry.', meditationHours: 'h', meditationMinutes: 'min', meditationHoursLabel: 'Hours', meditationMinutesLabel: 'Minutes',
     meditationCounters: { meditationInnerLight: 'For inner light', meditationInnerSound: 'For inner sound' },
     nonviolenceReadOnly: 'Viewing a saved entry.',
     nonviolenceProgress: '{filled} of 3 fields completed', nonviolenceStartReminder: 'Start with any field.',
     nonviolenceRemaining: 'Remaining: {fields}', nonviolenceComplete: 'All fields are complete.',
     nonviolenceSaving: 'Saving…', nonviolenceAutoSaved: 'Saved automatically', nonviolenceSaved: 'Saved',
     nonviolenceStorageError: 'Could not save. Please try again.', retry: 'Retry',
-    allBlocks: 'All blocks', nextBlock: 'Next block', nextBlockMessage: 'This section is still in development.',
+    allBlocks: 'All blocks', finish: 'Finish', nextBlock: 'Next block', nextBlockMessage: 'This section is still in development.',
     nonviolenceCounters: { thoughts: 'In thoughts', words: 'In words', actions: 'In actions' },
     truthfulnessCounters: {
       untruth: 'Untruth', deception: 'Deception', hypocrisy: 'Hypocrisy', fraud: 'Fraud',
@@ -175,8 +177,9 @@ const uiCopy = Object.freeze({
       knowledgePride: 'Pride in knowledge', wealthPride: 'Pride in wealth', statusPride: 'Pride in status',
     },
     decreaseCounter: 'Decrease violations: {label}', increaseCounter: 'Increase violations: {label}',
-    decreaseMeditation: 'Decrease meditation time: {label}', increaseMeditation: 'Increase meditation time: {label}',
-    blocksProgressHeading: 'SECTIONS / COMPLETED',
+    decreaseMeditationHours: 'Decrease meditation hours: {label}', increaseMeditationHours: 'Increase meditation hours: {label}',
+    decreaseMeditationMinutes: 'Decrease meditation minutes: {label}', increaseMeditationMinutes: 'Increase meditation minutes: {label}',
+    blocksProgressHeading: 'SECTIONS / PROGRESS',
     blocks: {
       nonviolence: 'Nonviolence', truthfulness: 'Truthfulness', chastity: 'Chastity',
       loveHumility: 'Love for all beings', vegetarianDiet: 'Vegetarian diet',
@@ -516,6 +519,7 @@ const dailyChoicesNext = document.querySelector('#daily-choices-next');
 const dailyChoicesNextLabel = document.querySelector('#daily-choices-next-label');
 const dailyChoicesNextNotice = document.querySelector('#daily-choices-next-notice');
 const dailyChoiceButtons = document.querySelectorAll('[data-daily-choice-section]');
+const meditationObservations = document.querySelector('#meditation-observations');
 const meditationBack = document.querySelector('#meditation-back span');
 const meditationKicker = document.querySelector('#meditation-kicker');
 const meditationTitle = document.querySelector('#meditation-title');
@@ -523,8 +527,8 @@ const meditationDate = document.querySelector('#meditation-date');
 const meditationReadOnly = document.querySelector('#meditation-read-only');
 const meditationSaveStatus = document.querySelector('#meditation-save-status');
 const meditationCounterLabels = document.querySelectorAll('[id^="meditation-"][id$="-label"]');
-const meditationValues = document.querySelectorAll('[data-meditation-value]');
-const meditationUnits = document.querySelectorAll('[data-meditation-unit]');
+const meditationTimeLabels = document.querySelectorAll('[data-meditation-time-label]');
+const meditationInputs = document.querySelectorAll('[data-meditation-input]');
 const meditationButtons = document.querySelectorAll('[data-meditation-action]');
 const historyMonthsBack = document.querySelector('#history-months-back span');
 const historyMonthsKicker = document.querySelector('#history-months-kicker');
@@ -607,7 +611,7 @@ const BLOCK_COMPLETION_CONFIG = Object.freeze({
   loveHumility: { source: 'loveAllBeings', fields: LOVE_ALL_BEINGS_FIELDS, type: 'counter' },
   vegetarianDiet: { fields: ['vegetarianFood'], type: 'choice' },
   selflessService: { fields: ['selflessService'], type: 'choice' },
-  meditationTime: { fields: MEDITATION_FIELDS, type: 'counter' },
+  meditationTime: { fields: MEDITATION_FIELDS, type: 'meditation' },
 });
 
 function normalizeLanguage(value) {
@@ -925,9 +929,9 @@ function getBlockCompletionPercent(blockKey, dateKey = getTodayKey()) {
   const entry = getEntry(dateKey);
   const completedFields = config.fields.filter((field) => {
     const value = config.source ? entry?.[config.source]?.[field] : entry?.[field];
-    return config.type === 'choice'
-      ? value === 'yes' || value === 'no'
-      : getCounterValue(value) !== null;
+    if (config.type === 'choice') return value === 'yes' || value === 'no';
+    if (config.type === 'meditation') return getMeditationTotalMinutes(entry, field) !== null;
+    return getCounterValue(value) !== null;
   }).length;
 
   return Math.round((completedFields / config.fields.length) * 100);
@@ -986,10 +990,27 @@ function getDailyChoices(dateKey) {
   }, {});
 }
 
+function getMeditationMinutesKey(field) {
+  return `${field}Minutes`;
+}
+
+function getMeditationDuration(entry, field) {
+  const hours = getCounterValue(entry?.[field]);
+  const rawMinutes = getCounterValue(entry?.[getMeditationMinutesKey(field)]);
+  const minutes = rawMinutes !== null && rawMinutes <= 59 ? rawMinutes : null;
+  if (hours === null && minutes === null) return null;
+  return { hours: hours ?? 0, minutes: minutes ?? 0 };
+}
+
+function getMeditationTotalMinutes(entry, field) {
+  const duration = getMeditationDuration(entry, field);
+  return duration ? duration.hours * 60 + duration.minutes : null;
+}
+
 function getMeditationCounters(dateKey) {
   const entry = getEntry(dateKey);
   return MEDITATION_FIELDS.reduce((counters, field) => {
-    counters[field] = getCounterValue(entry?.[field]) ?? 0;
+    counters[field] = getMeditationDuration(entry, field) || { hours: 0, minutes: 0 };
     return counters;
   }, {});
 }
@@ -1234,8 +1255,10 @@ function saveDailyChoice(dateKey, field, value) {
   }
 }
 
-function saveMeditationCounter(dateKey, field, value) {
-  if (dateKey !== getTodayKey() || !MEDITATION_FIELDS.includes(field) || !Number.isInteger(value) || value < 0) return false;
+function saveMeditationCounter(dateKey, field, part, value) {
+  const isMinutes = part === 'minutes';
+  const valueIsValid = Number.isInteger(value) && value >= 0 && (!isMinutes || value <= 59);
+  if (dateKey !== getTodayKey() || !MEDITATION_FIELDS.includes(field) || (part !== 'hours' && !isMinutes) || !valueIsValid) return false;
   const journalData = getJournalData();
   if (!journalData) return false;
 
@@ -1246,7 +1269,7 @@ function saveMeditationCounter(dateKey, field, value) {
     text: typeof existingEntry?.text === 'string' ? existingEntry.text : '',
     createdAt: existingEntry?.createdAt || timestamp,
     updatedAt: timestamp,
-    [field]: value,
+    [isMinutes ? getMeditationMinutesKey(field) : field]: value,
   };
 
   try {
@@ -1305,6 +1328,13 @@ function formatHistoryValue(value) {
   return counterValue === null ? '—' : String(counterValue);
 }
 
+function formatMeditationDuration(totalMinutes, copy) {
+  if (totalMinutes === null) return '—';
+  const hours = Math.floor(totalMinutes / 60);
+  const minutes = totalMinutes % 60;
+  return `${hours} ${copy.meditationHours} ${minutes} ${copy.meditationMinutes}`;
+}
+
 function formatHistoryChoice(value, copy) {
   if (value === 'yes') return copy.dailyChoicesYes;
   if (value === 'no') return copy.dailyChoicesNo;
@@ -1348,7 +1378,7 @@ function getHistoryMatrixGroups(copy) {
       title: copy.meditationTitle,
       rows: MEDITATION_FIELDS.map((field) => ({
         label: copy.meditationCounters[field],
-        value: (entry) => formatHistoryValue(entry?.[field]),
+        value: (entry) => formatMeditationDuration(getMeditationTotalMinutes(entry, field), copy),
       })),
     },
   ];
@@ -1535,18 +1565,18 @@ function getChoiceAnalyticsSections(copy, valueDates, closedDates, previousValue
 
 function getMeditationAnalyticsRows(copy, valueDates, closedDates, previousValueDates, previousClosedDates) {
   return MEDITATION_FIELDS.map((field) => {
-    const current = getNumericAnalytics(valueDates, closedDates, (entry) => entry?.[field]);
-    const previous = getNumericAnalytics(previousValueDates, previousClosedDates, (entry) => entry?.[field]);
+    const current = getNumericAnalytics(valueDates, closedDates, (entry) => getMeditationTotalMinutes(entry, field));
+    const previous = getNumericAnalytics(previousValueDates, previousClosedDates, (entry) => getMeditationTotalMinutes(entry, field));
     return {
       label: copy.meditationCounters[field],
       cells: [
-        current.completed,
-        current.missed,
-        current.min,
-        current.max,
-        current.total,
-        previous.completed ? previous.total : null,
-      ].map(formatAnalyticsValue),
+        formatAnalyticsValue(current.completed),
+        formatAnalyticsValue(current.missed),
+        formatMeditationDuration(current.min, copy),
+        formatMeditationDuration(current.max, copy),
+        formatMeditationDuration(current.total, copy),
+        formatMeditationDuration(previous.completed ? previous.total : null, copy),
+      ],
     };
   });
 }
@@ -2041,38 +2071,54 @@ function updateDailyChoicesScreen() {
   });
 }
 
-function updateMeditationScreen() {
+function updateMeditationSaveStatus() {
   if (!activeMeditationDate) return;
   const copy = uiCopy[currentLanguage];
-  const counters = getMeditationCounters(activeMeditationDate);
-  const editable = isMeditationEditable();
   const entry = getEntry(activeMeditationDate);
-  const hasSavedCounters = MEDITATION_FIELDS.some((field) => getCounterValue(entry?.[field]) !== null);
+  const hasSavedCounters = MEDITATION_FIELDS.some((field) => getMeditationDuration(entry, field) !== null);
   let saveStatus = '';
 
   if (meditationSaveState === 'auto-saved') saveStatus = `${copy.nonviolenceAutoSaved} · ${copy.nonviolenceSaved}`;
   if (meditationSaveState === 'persisted' || (meditationSaveState === 'idle' && hasSavedCounters)) saveStatus = copy.nonviolenceSaved;
   if (meditationSaveState === 'error') saveStatus = copy.nonviolenceStorageError;
 
-  meditationDate.textContent = formatDate(activeMeditationDate);
-  meditationReadOnly.textContent = copy.meditationReadOnly;
-  meditationReadOnly.hidden = editable;
   meditationSaveStatus.textContent = saveStatus;
   meditationSaveStatus.hidden = !saveStatus;
   meditationSaveStatus.classList.toggle('is-error', meditationSaveState === 'error');
-  meditationBack.textContent = copy.allBlocks;
-  meditationValues.forEach((output) => {
-    output.textContent = String(counters[output.dataset.meditationValue]);
+}
+
+function updateMeditationScreen() {
+  if (!activeMeditationDate) return;
+  const copy = uiCopy[currentLanguage];
+  const counters = getMeditationCounters(activeMeditationDate);
+  const editable = isMeditationEditable();
+
+  meditationDate.textContent = formatDate(activeMeditationDate);
+  meditationReadOnly.textContent = copy.meditationReadOnly;
+  meditationReadOnly.hidden = editable;
+  updateMeditationSaveStatus();
+  meditationObservations.textContent = copy.observationsButton;
+  meditationBack.textContent = copy.finish;
+  meditationTimeLabels.forEach((label) => {
+    label.textContent = label.dataset.meditationTimeLabel === 'hours'
+      ? copy.meditationHoursLabel
+      : copy.meditationMinutesLabel;
   });
-  meditationUnits.forEach((unit) => {
-    unit.textContent = copy.meditationHours;
+  meditationInputs.forEach((input) => {
+    const field = input.dataset.meditationField;
+    const part = input.dataset.meditationPart;
+    input.value = String(counters[field][part]);
+    input.disabled = !editable;
+    input.setAttribute('aria-label', `${copy.meditationCounters[field]}: ${part === 'hours' ? copy.meditationHoursLabel : copy.meditationMinutesLabel}`);
   });
   meditationButtons.forEach((button) => {
     const field = button.dataset.meditationField;
     const action = button.dataset.meditationAction;
+    const part = button.dataset.meditationPart;
     const label = copy.meditationCounters[field];
     button.disabled = !editable;
-    button.setAttribute('aria-label', (action === 'increase' ? copy.increaseMeditation : copy.decreaseMeditation)
+    const actionKey = `${action === 'increase' ? 'increase' : 'decrease'}Meditation${part === 'hours' ? 'Hours' : 'Minutes'}`;
+    button.setAttribute('aria-label', copy[actionKey]
       .replace('{label}', label));
   });
 }
@@ -2265,7 +2311,7 @@ function openMeditation(dateKey = getTodayKey()) {
   activeMeditationDate = dateKey;
   clearMeditationSaveFeedbackTimer();
   const entry = getEntry(dateKey);
-  meditationSaveState = MEDITATION_FIELDS.some((field) => getCounterValue(entry?.[field]) !== null) ? 'persisted' : 'idle';
+  meditationSaveState = MEDITATION_FIELDS.some((field) => getMeditationDuration(entry, field) !== null) ? 'persisted' : 'idle';
   updateMeditationScreen();
   showScreen('meditation');
 }
@@ -2429,14 +2475,15 @@ function changeMeditationCounter(button) {
   if (!activeMeditationDate || !isMeditationEditable()) return;
   const field = button.dataset.meditationField;
   const action = button.dataset.meditationAction;
-  if (!MEDITATION_FIELDS.includes(field)) return;
+  const part = button.dataset.meditationPart;
+  if (!MEDITATION_FIELDS.includes(field) || (part !== 'hours' && part !== 'minutes')) return;
 
   const counters = getMeditationCounters(activeMeditationDate);
-  const currentValue = counters[field];
+  const currentValue = counters[field][part];
   const nextValue = action === 'increase' ? currentValue + 1 : currentValue - 1;
-  if (nextValue < 0) return;
+  if (nextValue < 0 || (part === 'minutes' && nextValue > 59)) return;
 
-  if (saveMeditationCounter(activeMeditationDate, field, nextValue)) {
+  if (saveMeditationCounter(activeMeditationDate, field, part, nextValue)) {
     meditationSaveState = 'auto-saved';
     updateMeditationScreen();
     scheduleMeditationSavedFeedback();
@@ -2444,6 +2491,36 @@ function changeMeditationCounter(button) {
     meditationSaveState = 'error';
     updateMeditationScreen();
   }
+}
+
+function changeMeditationInput(input, refreshScreen = true) {
+  if (!activeMeditationDate || !isMeditationEditable()) return;
+  const field = input.dataset.meditationField;
+  const part = input.dataset.meditationPart;
+  if (!MEDITATION_FIELDS.includes(field) || (part !== 'hours' && part !== 'minutes')) return;
+
+  const rawValue = input.value.trim();
+  const parsedValue = Number(rawValue || 0);
+  const nextValue = Number.isInteger(parsedValue) && parsedValue >= 0
+    ? (part === 'minutes' ? Math.min(parsedValue, 59) : parsedValue)
+    : 0;
+  input.value = String(nextValue);
+
+  if (saveMeditationCounter(activeMeditationDate, field, part, nextValue)) {
+    meditationSaveState = 'auto-saved';
+    if (refreshScreen) updateMeditationScreen();
+    else updateMeditationSaveStatus();
+    scheduleMeditationSavedFeedback();
+  } else {
+    meditationSaveState = 'error';
+    if (refreshScreen) updateMeditationScreen();
+    else updateMeditationSaveStatus();
+  }
+}
+
+function saveMeditationInput(input) {
+  if (!input.value.trim()) return;
+  changeMeditationInput(input, false);
 }
 
 function persistActiveEntry(showFeedback = true) {
@@ -2494,6 +2571,7 @@ document.querySelector('#daily-choices-back').addEventListener('click', showBloc
 dailyChoicesNext.addEventListener('click', () => {
   openMeditation();
 });
+meditationObservations.addEventListener('click', openObservations);
 document.querySelector('#meditation-back').addEventListener('click', showBlocks);
 document.querySelector('#history-months-back').addEventListener('click', () => showScreen('menu'));
 document.querySelector('#history-days-back').addEventListener('click', openHistoryMonths);
@@ -2538,6 +2616,8 @@ chastityButtons.forEach((button) => button.addEventListener('click', () => chang
 loveAllBeingsButtons.forEach((button) => button.addEventListener('click', () => changeLoveAllBeingsCounter(button)));
 dailyChoiceButtons.forEach((button) => button.addEventListener('click', () => changeDailyChoice(button)));
 meditationButtons.forEach((button) => button.addEventListener('click', () => changeMeditationCounter(button)));
+meditationInputs.forEach((input) => input.addEventListener('input', () => saveMeditationInput(input)));
+meditationInputs.forEach((input) => input.addEventListener('change', () => changeMeditationInput(input)));
 previousButton.addEventListener('click', openHistoryMonths);
 entryDate.addEventListener('input', () => {
   noticeDate = null;

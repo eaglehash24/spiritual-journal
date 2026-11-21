@@ -410,16 +410,16 @@ h1 {
 .nonviolence-summary,
 .nonviolence-save-area,
 .nonviolence-next-notice { text-align: center; }
-.nonviolence-date { margin: 8px 0 12px; }
+.nonviolence-date { margin: 4px 0 6px; }
 
 .nonviolence-read-only {
-  margin: -2px 0 8px;
+  margin: -2px 0 5px;
   color: var(--olive);
   font-size: 12px;
   line-height: 1.4;
 }
 
-.nonviolence-summary { margin: 0 0 6px; }
+.nonviolence-summary { margin: 0 0 4px; }
 
 .nonviolence-progress,
 .nonviolence-reminder,
@@ -436,8 +436,8 @@ h1 {
 
 .nonviolence-save-area {
   display: flex;
-  min-height: 18px;
-  margin: 0 0 6px;
+  min-height: 16px;
+  margin: 0 0 4px;
   align-items: center;
   justify-content: center;
   gap: 8px;
@@ -550,8 +550,8 @@ h1 {
 }
 
 #nonviolence-screen {
-  padding-top: max(62px, calc(env(safe-area-inset-top) + 42px));
-  padding-bottom: max(20px, env(safe-area-inset-bottom));
+  padding-top: max(34px, calc(env(safe-area-inset-top) + 22px));
+  padding-bottom: max(16px, env(safe-area-inset-bottom));
 }
 
 #truthfulness-screen,
@@ -826,17 +826,56 @@ h1 {
 
 .meditation-counters { display: grid; gap: 8px; }
 
-.meditation-value-display {
-  display: inline-flex;
-  min-width: 0;
-  min-height: 42px;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
+.meditation-time-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
 }
 
-.meditation-value-display .counter-value { min-width: 1ch; }
-.meditation-unit { color: var(--olive); font-size: 14px; font-weight: 600; }
+.meditation-time-part { min-width: 0; }
+
+.meditation-time-label {
+  display: block;
+  margin: 0 0 4px;
+  color: var(--olive);
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.meditation-time-grid .counter-controls {
+  grid-template-columns: 36px minmax(0, 1fr) 36px;
+  gap: 4px;
+}
+
+.meditation-time-grid .counter-step {
+  min-height: 42px;
+  font-size: 22px;
+}
+
+.meditation-value-input {
+  width: 100%;
+  min-width: 0;
+  height: 42px;
+  padding: 0 2px;
+  border: 0;
+  appearance: textfield;
+  color: var(--deep-olive);
+  background: transparent;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  line-height: 1;
+  text-align: center;
+}
+
+.meditation-value-input::-webkit-outer-spin-button,
+.meditation-value-input::-webkit-inner-spin-button {
+  margin: 0;
+  -webkit-appearance: none;
+}
+
+.meditation-value-input:focus-visible { outline: 2px solid var(--olive); outline-offset: -2px; }
+.meditation-value-input:disabled { color: var(--olive); opacity: .65; }
 
 .meditation-navigation { grid-template-columns: minmax(0, 1fr); }
 
@@ -1482,7 +1521,7 @@ h1 {
   }
 
   #nonviolence-screen {
-    padding: 50px 24px;
+    padding: 28px 24px 24px;
   }
 
   #truthfulness-screen,

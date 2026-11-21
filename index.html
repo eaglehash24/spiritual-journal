@@ -97,7 +97,7 @@
       <button class="screen-back" type="button" id="blocks-back">← <span>К меню</span></button>
       <div class="journal-panel blocks-panel">
         <p class="journal-kicker" id="blocks-kicker">Духовный дневник</p>
-        <p class="blocks-progress-heading" id="blocks-progress-heading">РАЗДЕЛЫ / ЗАПОЛНЕНО</p>
+        <p class="blocks-progress-heading" id="blocks-progress-heading">РАЗДЕЛЫ / ПРОГРЕСС</p>
         <p class="entry-date-label blocks-date" id="blocks-date"></p>
         <ul class="journal-block-list">
           <li><button class="journal-block" type="button" data-journal-block="nonviolence"><span class="journal-block-label" data-block-label>Ненасилие</span><span class="journal-block-progress" data-block-progress>0%</span></button></li>
@@ -373,30 +373,51 @@
         <div class="meditation-counters">
           <section class="counter-row">
             <p class="counter-label" id="meditation-inner-light-label" data-meditation-label="meditationInnerLight">На внутренний свет</p>
-            <div class="counter-controls">
-              <button class="counter-step" type="button" data-meditation-action="decrease" data-meditation-field="meditationInnerLight">−</button>
-              <div class="meditation-value-display">
-                <output class="counter-value" data-meditation-value="meditationInnerLight" aria-labelledby="meditation-inner-light-label">0</output>
-                <span class="meditation-unit" data-meditation-unit>ч.</span>
+            <div class="meditation-time-grid">
+              <div class="meditation-time-part">
+                <span class="meditation-time-label" data-meditation-time-label="hours">Часы</span>
+                <div class="counter-controls">
+                  <button class="counter-step" type="button" data-meditation-action="decrease" data-meditation-field="meditationInnerLight" data-meditation-part="hours">−</button>
+                  <input class="counter-value meditation-value-input" type="number" min="0" step="1" inputmode="numeric" data-meditation-input data-meditation-field="meditationInnerLight" data-meditation-part="hours" value="0">
+                  <button class="counter-step" type="button" data-meditation-action="increase" data-meditation-field="meditationInnerLight" data-meditation-part="hours">+</button>
+                </div>
               </div>
-              <button class="counter-step" type="button" data-meditation-action="increase" data-meditation-field="meditationInnerLight">+</button>
+              <div class="meditation-time-part">
+                <span class="meditation-time-label" data-meditation-time-label="minutes">Минуты</span>
+                <div class="counter-controls">
+                  <button class="counter-step" type="button" data-meditation-action="decrease" data-meditation-field="meditationInnerLight" data-meditation-part="minutes">−</button>
+                  <input class="counter-value meditation-value-input" type="number" min="0" max="59" step="1" inputmode="numeric" data-meditation-input data-meditation-field="meditationInnerLight" data-meditation-part="minutes" value="0">
+                  <button class="counter-step" type="button" data-meditation-action="increase" data-meditation-field="meditationInnerLight" data-meditation-part="minutes">+</button>
+                </div>
+              </div>
             </div>
           </section>
           <section class="counter-row">
             <p class="counter-label" id="meditation-inner-sound-label" data-meditation-label="meditationInnerSound">На внутренний звук</p>
-            <div class="counter-controls">
-              <button class="counter-step" type="button" data-meditation-action="decrease" data-meditation-field="meditationInnerSound">−</button>
-              <div class="meditation-value-display">
-                <output class="counter-value" data-meditation-value="meditationInnerSound" aria-labelledby="meditation-inner-sound-label">0</output>
-                <span class="meditation-unit" data-meditation-unit>ч.</span>
+            <div class="meditation-time-grid">
+              <div class="meditation-time-part">
+                <span class="meditation-time-label" data-meditation-time-label="hours">Часы</span>
+                <div class="counter-controls">
+                  <button class="counter-step" type="button" data-meditation-action="decrease" data-meditation-field="meditationInnerSound" data-meditation-part="hours">−</button>
+                  <input class="counter-value meditation-value-input" type="number" min="0" step="1" inputmode="numeric" data-meditation-input data-meditation-field="meditationInnerSound" data-meditation-part="hours" value="0">
+                  <button class="counter-step" type="button" data-meditation-action="increase" data-meditation-field="meditationInnerSound" data-meditation-part="hours">+</button>
+                </div>
               </div>
-              <button class="counter-step" type="button" data-meditation-action="increase" data-meditation-field="meditationInnerSound">+</button>
+              <div class="meditation-time-part">
+                <span class="meditation-time-label" data-meditation-time-label="minutes">Минуты</span>
+                <div class="counter-controls">
+                  <button class="counter-step" type="button" data-meditation-action="decrease" data-meditation-field="meditationInnerSound" data-meditation-part="minutes">−</button>
+                  <input class="counter-value meditation-value-input" type="number" min="0" max="59" step="1" inputmode="numeric" data-meditation-input data-meditation-field="meditationInnerSound" data-meditation-part="minutes" value="0">
+                  <button class="counter-step" type="button" data-meditation-action="increase" data-meditation-field="meditationInnerSound" data-meditation-part="minutes">+</button>
+                </div>
+              </div>
             </div>
           </section>
         </div>
 
         <div class="nonviolence-navigation meditation-navigation">
-          <button class="journal-action journal-action-secondary" type="button" id="meditation-back">← <span>Все блоки</span></button>
+          <button class="journal-action journal-action-secondary" type="button" id="meditation-observations">Мои наблюдения</button>
+          <button class="journal-action journal-action-secondary" type="button" id="meditation-back"><span>Завершить</span></button>
         </div>
       </div>
     </section>
