@@ -1410,6 +1410,14 @@ h1 {
 }
 
 @media (max-width: 767px) {
+  #nonviolence-screen {
+    padding-top: max(20px, calc(env(safe-area-inset-top) + 8px));
+  }
+
+  .nonviolence-panel { margin-block: 0 auto; }
+  .nonviolence-panel .journal-kicker { margin-bottom: 5px; }
+  .nonviolence-panel .nonviolence-date { margin-block: 4px 6px; }
+
   .menu-panel,
   .shiva-symbol {
     border: 0;
